@@ -17,5 +17,5 @@ Use the order `xmap --help`(or more concise,`xmap -h`),you can see a brief intro
       -w, --whitelist-file=path     File of subnets to include, in CIDR notation,
                                       e.g., 2001::/64, 192.168.0.0/16,
                                       www.qq.com/32 (max len of domain: 256)
-  -I, --list-of-ips-file=path   List of individual addresses to scan in random
-                                  order, e.g., 2001:db8::1, 192.168.0.1
+      -I, --list-of-ips-file=path   List of individual addresses to scan in random
+                                      order, e.g., 2001:db8::1, 192.168.0.1
