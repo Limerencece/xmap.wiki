@@ -36,4 +36,4 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
   - `2001::/64` (IPv6 CIDR block)
   - `192.168.0.1/16` (IPv4 CIDR block)
   - `www.qq.com` (domain name)
-  Default values: `::/0` (IPv6) and `0.0.0.0/0` (IPv4).
+  - Default values: `::/0` (IPv6) and `0.0.0.0/0` (IPv4).
