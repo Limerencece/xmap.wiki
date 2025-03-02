@@ -64,8 +64,7 @@ Examples:
    
 ## Target Port Configuration
 
-- `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`.
-Examples:
+- `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`.<br>Examples:
   - `80,443`
   - `8080-8081`
   - `80,8080-8081`
