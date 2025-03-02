@@ -43,23 +43,27 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 
 1. Scan the IPv6 address space (`::/0-32`) :
 
-   ```bash
+   ```
    xmap
+   ```
    
 2. Scan the entire IPv4 address space (`0.0.0.0/0-32`) :
 
-   ```bash
+   ```
    xmap -4
+   ```
    
 3. Scan both `2001::/8` and `2002::/16` subnets for their respective address spaces (`2001::/8-32` and `2002::/16-32`) :
 
-   ```bash
+   ```
    xmap 2001::/8 2002::/16
+   ```
    
 4. Scan the 2001::/32-64 address space : 
 
-   ```bash
+   ```
    xmap -x 64 2001::/32
+   ```
    
 ## Target Port Configuration
 
@@ -71,8 +75,9 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 
 **Note**: `-P` is particularly useful in DNS modules. In DNS scanning, it is often used to match the number of questions specified in `--probe-args`. When combined with `--target-port`, a target is defined as `<ip/x, port, index>`. For example, if `--probe-args` contains multiple DNS queries like `"A,example.com;AAAA,www.example.com"`, you would use `-P 2` and `-p 53` : 
 
-   ```bash
+   ```
    xmap -p 53 -P 2 --probe-args="A,example.com;AAAA,www.example.com"
+   ```
 
 ## Output Configuration
 
