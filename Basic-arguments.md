@@ -1,4 +1,4 @@
-Using the command `xmap --help` (or more concisely, `xmap -h`), you can see a brief introduction to the basic arguments as follows:
+Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
 
     Basic arguments:
       -6, --ipv6                    Scanning the IPv6 networks (default)
