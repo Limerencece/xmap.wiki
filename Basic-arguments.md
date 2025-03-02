@@ -20,10 +20,9 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
       -I, --list-of-ips-file=path   List of individual addresses to scan in random
                                       order, e.g., 2001:db8::1, 192.168.0.1
 
-1. a
-2. b
+`hello`
+* a
+* b
+> abcd
+***sadadada
 
-> 
-***
-
-hello
