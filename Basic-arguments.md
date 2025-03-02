@@ -46,25 +46,22 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
    ```
    xmap
    ```
-   
 2. Scan the entire IPv4 address space (`0.0.0.0/0-32`) :
 
    ```
    xmap -4
-   ```
-   
+   ```  
 3. Scan both `2001::/8` and `2002::/16` subnets for their respective address spaces (`2001::/8-32` and `2002::/16-32`) :
 
    ```
    xmap 2001::/8 2002::/16
    ```
-   
 4. Scan the 2001::/32-64 address space : 
 
    ```
    xmap -x 64 2001::/32
    ```
-   
+
 ## Target Port Configuration
 
 - `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`.<br>Examples:
