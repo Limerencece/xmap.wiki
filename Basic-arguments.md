@@ -44,4 +44,5 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 1. Scan the entire IPv6 address space (`::/0-32`) using Echo ping and output to stdout:
    ```
    xmap
-   
+
+   ```
