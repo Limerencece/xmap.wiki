@@ -31,8 +31,7 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 ## Scan Range Configuration
 
 - `-x`, `--max-len=len`: Set the maximum IP bit length to scan (default = 32).
-- `ip|domain|range`: Specify the IP addresses, DNS hostnames, or IP ranges to scan (supports CIDR block notation).
-Examples:
+- `ip|domain|range`: Specify the IP addresses, DNS hostnames, or IP ranges to scan (supports CIDR block notation).<br>Examples:
   - `2001::1` (IPv6 address)
   - `192.168.0.1` (IPv4 address)
   - `2001::/64` (IPv6 CIDR block)
