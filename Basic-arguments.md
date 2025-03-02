@@ -1,5 +1,5 @@
 Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
-
+    ```bash
     Basic arguments:
       -6, --ipv6                    Scanning the IPv6 networks (default)
       -4, --ipv4                    Scanning the IPv4 networks
@@ -19,6 +19,7 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
                                       www.qq.com/32 (max len of domain: 256)
       -I, --list-of-ips-file=path   List of individual addresses to scan in random
                                       order, e.g., 2001:db8::1, 192.168.0.1
+    ```
 
 ## Network Type Selection
 
