@@ -64,7 +64,9 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 ## Target Port Configuration
 
 - `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`. Examples:
-  - `80,443,8080-8081`
+  - `80,443`
+  - `8080-8081`
+  - `80,8080-8081`
 - `-P`, `--target-index=num`: Specify the payload number to scan. When used with `--target-port`, a target is defined as `<ip/x, port, index>`.
 
 **Note**: `-p` and `-P` are used together to define specific targets for scanning.
