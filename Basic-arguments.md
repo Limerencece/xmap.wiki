@@ -69,9 +69,8 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
   - `80,8080-8081`
 - `-P`, `--target-index=num`: Specify the payload number to scan.
 
-**Note**: `-P` is particularly useful in DNS modules. In DNS scanning, it is often used to match the number of questions specified in `--probe-args`. When combined with `--target-port`, a target is defined as `<ip/x, port, index>`.<br>For example:
-- If `--probe-args` contains multiple DNS queries like `"A,example.com;AAAA,www.example.com"`, you would use `-P 2` and `-p 53` : 
+**Note**: `-P` is particularly useful in DNS modules. In DNS scanning, it is often used to match the number of questions specified in `--probe-args`. When combined with `--target-port`, a target is defined as `<ip/x, port, index>`. If `--probe-args` contains multiple DNS queries like `"A,example.com;AAAA,www.example.com"`, you would use `-P 2` and `-p 53` : 
 
    ```bash
-   xmap -p 53 -P 2 --probe-args="raw:recurse:text:A,baidu.com;NS,qq.com"
+   xmap -p 53 -P 2 --probe-args="A,example.com;AAAA,www.example.com"
 
