@@ -35,5 +35,5 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 - `ip|domain|range`: Specify the IP addresses, DNS hostnames, or IP ranges to scan (supports CIDR block notation). Examples:
   - `2001::/64` (IPv6 CIDR block)
   - `192.168.0.1/16` (IPv4 CIDR block)
-  - `www.qq.com/32` (domain name)
-  - Default values: `::/0` (IPv6) and `0.0.0.0/0` (IPv4).
+  - `www.qq.com` (domain name)
+  Default values: `::/0` (IPv6) and `0.0.0.0/0` (IPv4).
