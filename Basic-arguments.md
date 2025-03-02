@@ -74,3 +74,13 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
    ```bash
    xmap -p 53 -P 2 --probe-args="A,example.com;AAAA,www.example.com"
 
+## Output Configuration
+
+- `-o`, `--output-file=name`: Write scan results to a file. Use `-` for stdout (standard output).
+
+### Supported Formats
+XMap supports multiple output formats, including:
+- **CSV**: Comma-separated values, suitable for spreadsheet applications.
+- **JSON**: Structured data format, ideal for programmatic processing.
+
+For more detailed information on output options, including customizing fields and formatting, please refer to <https://github.com/Limerencece/xmap/wiki/Output-options>.
