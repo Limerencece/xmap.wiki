@@ -20,11 +20,9 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
       -I, --list-of-ips-file=path   List of individual addresses to scan in random
                                       order, e.g., 2001:db8::1, 192.168.0.1
 
-`hello`
-* a
-* b
-> abcd
+## Network Type Selection
 
-***
-sadadada
+- `-6`, `--ipv6`: Scan IPv6 networks (enabled by default).
+- `-4`, `--ipv4`: Scan IPv4 networks.
 
+**Note**: `-6` and `-4` are mutually exclusive. By default, XMap scans both IPv4 and IPv6 networks. If you need to scan only one type of network, specify it explicitly.
