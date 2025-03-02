@@ -43,22 +43,22 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 
 1. Scan the IPv6 address space (`::/0-32`) :
 
-   ```
+   ```bash
    xmap
    ```
 2. Scan the entire IPv4 address space (`0.0.0.0/0-32`) :
 
-   ```
+   ```bash
    xmap -4
    ```  
 3. Scan both `2001::/8` and `2002::/16` subnets for their respective address spaces (`2001::/8-32` and `2002::/16-32`) :
 
-   ```
+   ```bash
    xmap 2001::/8 2002::/16
    ```
 4. Scan the 2001::/32-64 address space : 
 
-   ```
+   ```bash
    xmap -x 64 2001::/32
    ```
 
@@ -82,7 +82,18 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 
 ### Supported Formats
 XMap supports multiple output formats, including:
-- **CSV**: Comma-separated values, suitable for spreadsheet applications.
-- **JSON**: Structured data format, ideal for programmatic processing.
+1. **CSV**: Comma-separated values, suitable for spreadsheet applications.
+2. **JSON**: Structured data format, ideal for programmatic processing.
 
 For more detailed information on output options, including customizing fields and formatting, please refer to <https://github.com/Limerencece/xmap/wiki/Output-options>.
+
+## Subnet Filtering
+
+- `-b`, `--blacklist-file=path`: File of subnets to exclude, accept DNS hostnames, in CIDR notation, one-per line. It is recommended you use this to exclude RFC 1918 addresses, multicast, IANA reserved space, and other IANA special-purpose addresses. An example blacklist file `blacklist4.conf` for this purpose.
+- `-w`, `--whitelist-file=path`: File of subnets to include, accept DNS hostnames, in CIDR notation, one-per line. Specifying a whitelist file is equivalent to specifying to ranges directly on the command line interface, but allows specifying a large number of subnets. An example whitelist file `whitelist6.conf` for this purpose.
+- `-I`, `--list-of-ips-file=path`: File of individual IP addresses to scan, one-per line. This feature allows you to scan a large number of unrelated addresses. If you have a small number of IPs, it is faster to specify these on the command line or by using `--whitelist-file`. 
+
+**Note**: 
+1. `--list-of-ips-file` should only be used when scanning more than 1 million addresses. 
+2. If both `--whitelist-file` and `--list-of-ips-file` are used, only hosts in the intersection of both sets will be scanned.
+3. Hosts specified in `--list-of-ips-file` but included in `--blacklist-file` will be excluded.
