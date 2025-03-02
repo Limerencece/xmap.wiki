@@ -31,7 +31,9 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
 ## Scan Range Configuration
 
 - `-x`, `--max-len=len`: Set the maximum IP bit length to scan (default = 32).
-- `ip|domain|range`: Specify the IP addresses, DNS hostnames, or IP ranges to scan (supports CIDR block notation). Examples:
+- `ip|domain|range`: Specify the IP addresses, DNS hostnames, or IP ranges to scan (supports CIDR block notation).
+
+Examples:
   - `2001::1` (IPv6 address)
   - `192.168.0.1` (IPv4 address)
   - `2001::/64` (IPv6 CIDR block)
@@ -63,7 +65,8 @@ Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a b
    
 ## Target Port Configuration
 
-- `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`. Examples:
+- `-p`, `--target-port=port|range`: Specify the TCP or UDP port(s) to scan (for SYN scans and basic UDP scans). Supports port ranges using `,` and `-`.
+Examples:
   - `80,443`
   - `8080-8081`
   - `80,8080-8081`
