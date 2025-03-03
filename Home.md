@@ -46,12 +46,12 @@ These updates provide information about the current state of the scan and are of
 
 ⚠️ **Warning!** If you do not know the scan rate that your network can support, you should experiment with different scan rates or bandwidth limits to find the fastest rate that your network can support before you see decreased results.
 
-By default, XMap will output the list of distinct IP addresses that responded successfully (e.g., with an ICMP Echo Reply or TCP SYN ACK packet) similar to the following. There are several additional formats (e.g., CSV and JSON) for outputting results. Additional output fields can be specified, and the results can be filtered using an output filter. [[more information](https://github.com/xmap/xmap/wiki/Results-Output)]
+By default, XMap will output the list of distinct IP addresses that responded successfully (e.g., with an ICMP Echo Reply or TCP SYN ACK packet) similar to the following (take IPv6 as an example). There are several additional formats (e.g., CSV and JSON) for outputting results. Additional output fields can be specified, and the results can be filtered using an output filter. [[more information](https://github.com/Limerencece/xmap/wiki/Output-Modules)]
 
     2001:db8::1
-    192.168.0.1
+    240e:30e:3d23::55d
     2001:db8::2
-    192.168.0.2
+    240e:30e:3d23::55e
     2001:db8::3
 
 We strongly encourage you to use a blacklist file to exclude both reserved/unallocated IP space (e.g., multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, XMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/xmap/blocklist.conf`. [[more information](https://github.com/xmap/xmap/wiki/Block-and-Allow-Lists)]
