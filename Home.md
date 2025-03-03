@@ -19,7 +19,7 @@ Or more concisely:
 
     xmap -B 10M -p 80 -n 10000 -o results.csv
 
-Due to the default value of the parameter `-x`(`--max-len`) being `32`, the default scanning range of XMap is `::/0-32`.However, XMap can also scan specific subnets or CIDR blocks. For example, to scan only `2001:db8::/32` on TCP/80, you would run:
+Due to the default value of the parameter `-x`(`--max-len=len`) being `32`, the default scanning range of XMap is `::/0-32`.However, XMap can also scan specific subnets or CIDR blocks. For example, to scan only `2001:db8::/32` on TCP/80, you would run:
 
     xmap -x 128 -p 80 2001:db8::/32
 
@@ -54,50 +54,8 @@ By default, XMap will output the list of distinct IP addresses that responded su
     240e:30e:3d23::55e
     2001:db8::3
 
-We strongly encourage you to use a blacklist file to exclude both reserved/unallocated IP space (e.g., multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, XMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/xmap/blocklist.conf`. [[more information](https://github.com/xmap/xmap/wiki/Block-and-Allow-Lists)]
+We strongly encourage you to use a blacklist file to exclude both reserved/unallocated IP space (e.g., multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, XMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/xmap/blocklist.conf`. [[more information](https://github.com/Limerencece/xmap/wiki/Scan-Options)]
 
 If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run XMap, you can specify these in `/etc/xmap/xmap.conf` or use a custom configuration file.
 
-If you are attempting to troubleshoot scan-related issues, there are several options to help debug. First, it is possible to perform a dry run scan to see the packets that would be sent over the network by adding the `--dryrun` flag. Additionally, you can change the logging verbosity by setting the `--verbosity=n` flag.
-
-## Probe Modules
-
-XMap currently supports the following probe modules:
-- **ICMP Echo**: Default module for ICMP Echo Request scans.
-- **TCP SYN**: For TCP SYN scans.
-- **UDP**: For UDP-based scans.
-- **DNS**: For stateless, stateful, or address-spoofing DNS scans.
-
-To list all available probe modules, use the `--list-probe-modules` flag.
-
-## Output Modules
-
-XMap supports multiple output formats, including CSV and JSON. To list all available output modules, use the `--list-output-modules` flag.
-
-## Examples
-
-### Basic IPv6 Scan
-    $ xmap
-    Scan the entire IPv6 address space (`::/0`) using ICMP Echo and output to stdout.
-
-### Basic IPv4 Scan
-    $ xmap -4
-    Scan the entire IPv4 address space (`0.0.0.0/0`) using ICMP Echo and output to stdout.
-
-### Targeted Scan with Bandwidth Limit
-    $ xmap -N 5 -B 10M
-    Find 5 alive IPv6 hosts, scanning at 10 Mb/s.
-
-### Subnet Scan
-    $ xmap 2001::/8 2002::/16
-    Scan both subnets for `2001::/8-32` and `2002::/16-32` space.
-
-### Random IID Scan
-    $ xmap -x 64 2001::/32 -U rand
-    Scan `2001::/32-64` with random IID, e.g., `2001::1783:ab42:9247:cb38`.
-
-### TCP SYN Scan with Multiple Ports
-    $ xmap -M tcp_syn -p 80,443,8080-8081
-    Scan the entire IPv6 address space (`::/0`) for ports 80, 443, 8080, and 8081 using TCP SYN.
-
-For more detailed usage and advanced options, refer to the [[XMap Documentation]].
+If you are attempting to troubleshoot scan-related issues, there are several options to help debug. First, it is possible to perform a dry run scan to see the packets that would be sent over the network by adding the `--dryrun` flag. Additionally, you can change the logging verbosity by setting the `--verbosity=num` flag.
