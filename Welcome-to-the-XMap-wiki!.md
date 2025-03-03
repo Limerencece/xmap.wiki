@@ -58,3 +58,7 @@ We strongly encourage you to use a blacklist file to exclude both reserved/unall
 If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run XMap, you can specify these in `/etc/xmap/xmap.conf` or use a custom configuration file.
 
 If you are attempting to troubleshoot scan-related issues, there are several options to help debug. First, it is possible to perform a dry run scan to see the packets that would be sent over the network by adding the `--dryrun` flag. Additionally, you can change the logging verbosity by setting the `--verbosity=num` flag.
+
+---
+
+**After reading the above content, I believe you now have a preliminary understanding of XMap. If a more detailed beginner's guide is needed, please check out the [Getting Started Guide](https://github.com/Limerencece/xmap/wiki/Getting-Started-Guide).**
