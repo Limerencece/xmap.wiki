@@ -1,36 +1,48 @@
 ### Welcome to the XMap wiki!
 # XMap: A Fast IPv6 & IPv4 Network Scanner
 
-XMap is a fast network scanner designed for performing Internet-wide IPv6 and IPv4 network research scanning. It is a reimplementation and improvement of ZMap, offering full compatibility with ZMap while introducing novel scanning techniques and enhanced performance. XMap is capable of scanning the 32-bit IPv4 address space in under 45 minutes, and with a 10 gigE connection and PF_RING, it can achieve this in under 5 minutes. Additionally, XMap introduces a novel approach to IPv6 scanning, enabling rapid discovery of IPv6 network peripheries.
+XMap is a fast network scanner designed for performing Internet-wide IPv6 & IPv4 network research scanning.
+
+XMap is reimplemented and improved thoroughly from ZMap and is fully compatible with ZMap, armed with the "5 minutes" probing speed and novel scanning techniques. XMap is capable of scanning the 32-bits address space in under 45 minutes. With a 10 gigE connection and [PF_RING](http://www.ntop.org/products/packet-capture/pf_ring/), XMap can scan the 32-bits address space in under 5 minutes. Moreover, leveraging the novel IPv6 scanning approach, XMap can discover the IPv6 Network Periphery fast. Furthermore, XMap can scan the network space randomly with any length and at any position, such as 2001:db8::/32-64 and 192.168.0.1/16-20. Besides, XMap can probe multiple ports simultaneously.
+
+XMap operates on GNU/Linux, macOS, and BSD. XMap currently has implemented probe modules for ICMP Echo scans, TCP SYN scans, [UDP probes](https://github.com/idealeer/xmap/blob/master/examples/udp-probes/README), and **DNS scans (stateless, stateful, or address-spoofing)**.
+
+With banner grab and TLS handshake tool, [ZGrab2](https://github.com/zmap/zgrab2), more involved scans could be performed.
 
 If you're new to XMap or want a follow-along guide, check out the [[Getting Started Guide]].
 
 By default, XMap will perform an ICMP Echo scan on the specified IPv6 or IPv4 address space at the maximum rate possible. A more conservative configuration that will scan 10,000 random addresses on port 80 at a maximum 10 Mbps can be run as follows:
 
-    $ xmap --bandwidth=10M --target-port=80 --max-target=10000 --output-file=results.csv
+    xmap --bandwidth=10M --target-port=80 --max-targets=10000 --output-file=results.csv
 
 Or more concisely:
 
-    $ xmap -B 10M -p 80 -n 10000 -o results.csv
+    xmap -B 10M -p 80 -n 10000 -o results.csv
 
-By default, XMap will scan the entire IPv6 address space (`::/0`) or the entire IPv4 address space (`0.0.0.0/0`). However, XMap can also scan specific subnets or CIDR blocks. For example, to scan only `2001:db8::/32` and `192.168.0.0/16` on TCP/80, you would run:
+Due to the default value of the parameter `-x`(`--max-len`) being `32`, the default scanning range of XMap is `::/0-32`.However, XMap can also scan specific subnets or CIDR blocks. For example, to scan only `2001:db8::/32` on TCP/80, you would run:
 
-    $ xmap -p 80 2001:db8::/32 192.168.0.0/16
+    xmap -x 128 -p 80 2001:db8::/32
+
+If you want to scan only `10.0.0.0/8`, you need to explicitly declare it with `-4`:
+
+    xmap -4 -p 80 10.0.0.0/8
 
 In addition, XMap can be used to scan multiple ports or ranges of ports. For example,
 
-    $ xmap -p 80,443,445-447,500-502
+    xmap -p 80,443,445-447,500-502
 
 If the scan started successfully, XMap will output real-time status updates:
 
-    0% (1h51m left); send: 28777 562 Kp/s (560 Kp/s avg); recv: 1192 248 p/s (231 p/s avg); hits: 0.04%
-    0% (1h51m left); send: 34320 554 Kp/s (559 Kp/s avg); recv: 1442 249 p/s (234 p/s avg); hits: 0.04%
-    0% (1h50m left); send: 39676 535 Kp/s (555 Kp/s avg); recv: 1663 220 p/s (232 p/s avg); hits: 0.04%
-    0% (1h50m left); send: 45372 570 Kp/s (557 Kp/s avg); recv: 1890 226 p/s (232 p/s avg); hits: 0.04%
+    0:05 0% (2d09h left); send: 104117 20.9 Kp/s 14.97 Mb/s (20.7 Kp/s 14.87 Mb/s avg); recv: 156 35 p/s (31 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.15%
+    0:06 0% (2d09h left); send: 125126 21.0 Kp/s 15.06 Mb/s (20.8 Kp/s 14.90 Mb/s avg); recv: 197 41 p/s (32 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.16%
+    0:07 0% (2d09h left); send: 146065 20.9 Kp/s 15.01 Mb/s (20.8 Kp/s 14.92 Mb/s avg); recv: 243 46 p/s (34 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.17%
+    0:08 0% (2d09h left); send: 166973 20.9 Kp/s 14.99 Mb/s (20.8 Kp/s 14.93 Mb/s avg); recv: 288 45 p/s (35 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.17%
+    0:09 0% (2d09h left); send: 187892 20.9 Kp/s 15.00 Mb/s (20.8 Kp/s 14.93 Mb/s avg); recv: 337 49 p/s (37 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.18%
+    0:10 0% (2d09h left); send: 208809 20.9 Kp/s 15.00 Mb/s (20.8 Kp/s 14.94 Mb/s avg); recv: 388 51 p/s (38 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.19%
 
 These updates provide information about the current state of the scan and are of the following form: 
 
-    %-complete (est time remaining); packets-sent curr-send-rate (avg-send-rate); recv: packets-recv recv-rate (avg-recv-rate); hits: hit-rate
+    <elapsed-time> <%-complete> (<est-time-remaining>); send: <packets-sent> <curr-send-rate> <curr-bandwidth> (<avg-send-rate> <avg-bandwidth>); recv: <packets-recv> <recv-rate> (<avg-recv-rate>); drops: <drop-rate> (<avg-drop-rate>); hitrate: <hit-rate>
 
 ⚠️ **Warning!** If you do not know the scan rate that your network can support, you should experiment with different scan rates or bandwidth limits to find the fastest rate that your network can support before you see decreased results.
 
