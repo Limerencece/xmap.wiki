@@ -1,0 +1,1 @@
+Since XMap is reimplemented and improved thoroughly from ZMap and is fully compatible with ZMap, thanks to the [ZMap's Getting Started Guide](https://github.com/zmap/zmap/wiki/Getting-Started-Guide), we already have a reference for quickly getting started with XMap.
