@@ -1,4 +1,4 @@
-1. [[Home]]
+1. [[Welcome to the XMap wiki!]]
 2. [[Getting Started Guide]]
 3. [[Scanning Best Practices]]
 4. [[Installing XMap]]
