@@ -16,17 +16,26 @@ Or more concisely:
 
     xmap -B 10M -p 80 -n 10000 -o results.csv
 
-Due to the default value of the parameter `-x`(`--max-len=len`) being `32`, the default scanning range of XMap is `::/0-32`.However, XMap can also scan specific subnets or CIDR blocks. For example, to scan only `2001:db8::/32` on TCP/80, you would run:
+Due to the default value of the parameter `-x(--max-len=len)` being `32`, the default scanning range of XMap is `::/0-32`.However, XMap can also scan specific subnets or CIDR blocks. For example, to perform an ICMP Echo scan only on the `2001:db8::/32`, you would run:
 
-    xmap -x 128 -p 80 2001:db8::/32
+    xmap -x 128 2001:db8::/32
 
 If you want to scan only `10.0.0.0/8`, you need to explicitly declare it with `-4`:
 
-    xmap -4 -p 80 10.0.0.0/8
+    xmap -4 10.0.0.0/8
+
+In order to scan the network space randomly with any length and at any position, such as `2001:db8::/32-64` and `192.168.0.1/16-20`, you would run:
+
+    xmap -x 64 2001:db8::/32
+    xmap -4 -x 20 192.168.0.1/16
+
+You can also perform a TCP SYN scan on the specified IPv6 or IPv4 address space on TCP/80 using `-M`:
+
+    xmap -M tcp_syn -p 80
 
 In addition, XMap can be used to scan multiple ports or ranges of ports. For example,
 
-    xmap -p 80,443,445-447,500-502
+    xmap -M tcp_syn -p 80,443,445-447,500-502
 
 If the scan started successfully, XMap will output real-time status updates:
 
