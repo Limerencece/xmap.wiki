@@ -1,4 +1,3 @@
-### Welcome to the XMap wiki!
 # XMap: A Fast IPv6 & IPv4 Network Scanner
 
 XMap is a fast network scanner designed for performing Internet-wide IPv6 & IPv4 network research scanning.
