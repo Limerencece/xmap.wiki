@@ -8,8 +8,6 @@ XMap operates on GNU/Linux, macOS, and BSD. XMap currently has implemented probe
 
 With banner grab and TLS handshake tool, [ZGrab2](https://github.com/zmap/zgrab2), more involved scans could be performed.
 
-If you're new to XMap or want a follow-along guide, check out the [[Getting Started Guide]].
-
 By default, XMap will perform an ICMP Echo scan on the specified IPv6 or IPv4 address space at the maximum rate possible. A more conservative configuration that will scan 10,000 random addresses on port 80 at a maximum 10 Mbps can be run as follows:
 
     xmap --bandwidth=10M --target-port=80 --max-targets=10000 --output-file=results.csv
