@@ -2,19 +2,20 @@
 2. [[Getting Started Guide]]
 3. [[Scanning Best Practices]]
 4. [[Installing XMap]]
-4. Global Options
+5. Global Options
     1. [[Basic Arguments]]
     1. [[Scan Options]]
     1. [[Network Options]]
     1. [[Output Modules]]
     1. [[IID Modules]]
     1. [[Additional Options]]
-4. Probe Modules 
+6. Probe Modules 
     1. [[TCP SYN Probe Module]]
     1. [[UDP Probe Module]]
     1. [[ICMP Echo Probe Module]]
     1. [[DNS Probe Module]]
-4. Extending ZMap
+7. Extending XMap
     1. [[Sample Applications]]
     1. [[Writing Modules]]
-4. [[FAQ]]
+8. [[XMap in Academic Research]]
+9. [[FAQ]]
