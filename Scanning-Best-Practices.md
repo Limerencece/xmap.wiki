@@ -1,5 +1,3 @@
-# Scanning Best Practices
-
 Large-scale network scanning may induce several ethical concerns, as it may inadvertently affect systems and create additional work for network operators. To address these concerns, the XMap development team adheres to the ethical conventions for network measurement studies. These conventions ensure that our scanning activities are conducted responsibly and with minimal impact on the broader Internet ecosystem.
 
 ## Our Actions
