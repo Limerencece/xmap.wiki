@@ -19,3 +19,4 @@
     1. [[Writing Modules]]
 8. [[XMap in Academic Research]]
 9. [[FAQ]]
+10. [[Virtual Machine Configuration]]
