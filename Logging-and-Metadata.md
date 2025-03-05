@@ -1,3 +1,21 @@
+Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
+    
+    Logging and Metadata:
+      -q, --quiet                   Do not print status updates
+      -v, --verbosity=num           Level of log detail (0-5)  (default=`3')
+      -l, --log-file=name           Write log entries to file
+      -L, --log-directory=path      Write log entries to a timestamped file in this
+                                      directory
+      -m, --metadata-file=name      Output file for scan metadata (JSON)
+      -u, --status-updates-file=name
+                                    Write scan progress updates to CSV file
+          --disable-syslog          Disables logging messages to syslog
+          --notes=notes             Inject user-specified notes into scan metadata
+          --user-metadata=json      Inject user-specified JSON metadata into scan
+                                      metadata
+
+    
+
 ## LOGGING AND METADATA OPTIONS
 
 - `-q`, `--quiet`: Do not print status updates once per second.
