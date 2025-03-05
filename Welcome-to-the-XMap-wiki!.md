@@ -60,7 +60,7 @@ By default, XMap will output the list of distinct IP addresses that responded su
     240e:30e:3d23::55e
     2001:db8::3
 
-We strongly encourage you to use a blacklist file to exclude both reserved/unallocated IP space (e.g., multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, XMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/xmap/blocklist.conf`. [[more information](https://github.com/Limerencece/xmap/wiki/Scan-Options)]
+We strongly encourage you to use a blacklist file to exclude both reserved/unallocated IP space (e.g., multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, XMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/xmap/blacklist4.conf`. [[more information](https://github.com/Limerencece/xmap/wiki/Scan-Options)]
 
 If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run XMap, you can specify these in `/etc/xmap/xmap.conf` or use a custom configuration file.
 
