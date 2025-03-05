@@ -40,3 +40,5 @@ The example below will send a SIP `"OPTIONS"` request to UDP port 5060. This use
 ```shell
 sudo xmap -M udp -p 5060 -N 100 -R 300000 -O json --probe-args=template:/your/path/to/sip_options.tpl --output-fields="saddr,data" --output-filter="(success = 1 || success = 0) && (repeat = 0 || repeat = 1)"
 ```
+
+For more information about the UDP Probe Module, please refer to [ZMap's UDP Probe Module](https://github.com/zmap/zmap/wiki/UDP-Probe-Module).
