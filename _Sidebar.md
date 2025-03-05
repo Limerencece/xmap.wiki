@@ -11,9 +11,9 @@
     1. [[IID Modules]]
     1. [[Additional Options]]
 7. Probe Modules 
+    1. [[ICMP Echo Probe Module]]
     1. [[TCP SYN Probe Module]]
     1. [[UDP Probe Module]]
-    1. [[ICMP Echo Probe Module]]
     1. [[DNS Probe Module]]
 8. Extending XMap
     1. [[Sample Applications]]
