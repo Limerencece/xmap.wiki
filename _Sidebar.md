@@ -9,6 +9,7 @@
     1. [[Network Options]]
     1. [[Output Modules]]
     1. [[IID Modules]]
+    1. [[Logging and Metadata]]
     1. [[Additional Options]]
 7. Probe Modules 
     1. [[ICMP Echo Probe Module]]
