@@ -1,3 +1,19 @@
+Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
+    
+    Output Modules:
+      -O, --output-module=name      Select output module (default=`csv')
+                                      (default=`default')
+          --output-args=args        Arguments to pass to output module
+      -f, --output-fields=fields    Fields that should be output in result set, use
+                                      `,' and `*'
+      -F, --output-filter=filter    Specify a filter over the response fields to
+                                      limit what responses get sent to the output
+                                      module
+          --list-output-modules     List available output modules
+          --list-output-fields      List all fields that can be output by selected
+                                      probe module
+    
+
 ## OUTPUT OPTIONS
 
 XMap allows users to specify and write their own output modules for use with XMap. Output modules are responsible for processing the fieldsets returned by the probe module, and outputting them to the user. Users can specify output fields, and write filters over the output fields.
