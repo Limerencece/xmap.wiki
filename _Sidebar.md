@@ -1,4 +1,4 @@
-1. [[Welcome to the XMap wiki!]]
+1. [[Home]]
 2. [[Getting Started Guide]]
 3. [[Virtual Machine Configuration]]
 4. [[Scanning Best Practices]]
