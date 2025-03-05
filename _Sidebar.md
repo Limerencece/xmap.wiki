@@ -17,6 +17,5 @@
     1. [[UDP Probe Module]]
     1. [[DNS Probe Module]]
 8. Extending XMap
-    1. [[Sample Applications]]
     1. [[Writing Modules]]
 9. [[XMap in Academic Research]]
