@@ -87,7 +87,7 @@ XMap supports multiple output formats, including:
 1. **CSV**: Comma-separated values, suitable for spreadsheet applications.
 2. **JSON**: Structured data format, ideal for programmatic processing.
 
-For more detailed information on output options, including customizing fields and formatting, please refer to <https://github.com/Limerencece/xmap/wiki/Output-options>.
+For more detailed information on output options, including customizing fields and formatting, please refer to [Output Modules](https://github.com/Limerencece/xmap/wiki/Output-Modules).
 
 ## Subnet Filtering
 
