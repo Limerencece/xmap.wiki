@@ -1,4 +1,4 @@
-Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
+Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the output modules as follows:
     
     Output Modules:
       -O, --output-module=name      Select output module (default=`csv')
