@@ -68,7 +68,7 @@ zero
 
 ### Example
 
-1. **Scan with the `set` IID module and specify a set of IIDs:**
+**Scan with the `set` IID module and specify a set of IIDs:**
 
    ```bash
    xmap -U set --iid-args 2001:db8::1 2001:db8::/32
