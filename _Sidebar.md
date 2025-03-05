@@ -20,4 +20,3 @@
     1. [[Sample Applications]]
     1. [[Writing Modules]]
 9. [[XMap in Academic Research]]
-10. [[FAQ]]
