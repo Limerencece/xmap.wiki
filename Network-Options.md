@@ -15,11 +15,11 @@ Network options:
 
 Normally, XMap automatically detects these parameters and sets them. However, if your installation path is not correct or you have personalized needs, you can set these parameters yourself. 
 
--  ` -s`, `--source-port=port|range`: Source port(s) for scan packets, this(these) port(s) is the port used when sending scan packets. You can specify a single port (e.g., `-s 12345`) or a range of ports (e.g., `-s 10000-20000`). If you want to use `,` to set the source port, remember not to include a space after the `,` (e.g., `-s 12345,12346`).
+-  `-s`, `--source-port=port|range`: Source port(s) for scan packets, this(these) port(s) is the port used when sending scan packets. You can specify a single port (e.g., `-s 12345`) or a range of ports (e.g., `-s 10000-20000`). If you want to use `,` to set the source port, remember not to include a space after the `,` (e.g., `-s 12345,12346`).
 
 -  `-S`, `--source-ip=ip|range`: Source address(es) for scan packets, use `,`and `-` (max=`1024`). You can specify a single IP address (e.g., `-S 192.168.1.1`) or a range of IP addresses (e.g., `-S 192.168.1.1-192.168.1.10`).  This is helpful when you want to construct a packet with the source address set to the specified destination address.
--  ` -G`, `--gateway-mac=mac`: Specify gateway MAC address, e.g.,12:34:56:78:90:ab. The gateway MAC address is the next-hop MAC address used when sending packets to the target network. 
--  ` --source-mac=mac`: Specify source MAC address, e.g.,12:34:56:78:90:ab. The source MAC address is the MAC address used when sending scan packets.
+-  `-G`, `--gateway-mac=mac`: Specify gateway MAC address, e.g.,12:34:56:78:90:ab. The gateway MAC address is the next-hop MAC address used when sending packets to the target network. 
+-  `--source-mac=mac`: Specify source MAC address, e.g.,12:34:56:78:90:ab. The source MAC address is the MAC address used when sending scan packets.
 -  `-i`, `--interface=name`: Specify network interface to use. (e.g., `xmap -i eth0`).
 - `-X`, `--iplayer`: Sends IP packets instead of Ethernet (for VPNs). By default, XMap sends Ethernet packets. When using a VPN, you may need to send IP-layer packets instead.
 
