@@ -1,4 +1,4 @@
-Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the basic arguments as follows:
+Using the command `xmap --help` (or more concisely, `xmap -h` ), you can see a brief introduction to the logging and metadata as follows:
     
     Logging and Metadata:
       -q, --quiet                   Do not print status updates
@@ -40,7 +40,7 @@ There are several types of on-screen output that XMap produces. By default, XMap
 ```bash
 0:02 41%; send: 1 done (12 p/s 9.42 Kb/s avg); recv: 1 1 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 100.00%
 ```
-## Log
+### Log
 
 XMap also prints out informational messages during scanner configuration such as the following, which can be controlled with the `-v` argument.
 ```bash
